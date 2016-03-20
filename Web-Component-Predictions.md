@@ -13,4 +13,5 @@ Brian Ford – Angular Team
 - - -
 
 POLYMER
+
 The Polymer project from Google is often mistaken for, and used interchangeably with web components. Polymer is an application framework that is built on the concept of web components, and attempts to pollyfill certain web components APIs (such as Shadow DOM) for browsers where those APIs don’t exist.
